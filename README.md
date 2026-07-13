@@ -1,0 +1,2 @@
+# comic-translation
+comic-translation
